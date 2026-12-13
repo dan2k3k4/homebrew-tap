@@ -1,7 +1,7 @@
 # Written by the reprise-crm release workflow.
 cask "reprise-crm" do
-  version "0.5.1"
-  sha256 "c665cf5568ed780d1c24e3e4d036a06692a8077123140b79a842d1aa69bdf845"
+  version "0.5.2"
+  sha256 "efbca4ab6706958ce07fde393dc8f019d5c654f0e0f0df4d5a5323eaaeb4b7d0"
 
   url "https://github.com/dan2k3k4/reprise-crm/releases/download/v#{version}/reprise_#{version}_macos.zip"
   name "Reprise"
